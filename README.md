@@ -50,6 +50,19 @@ Tras editar archivos de un bundle enlazado localmente hay que recomponer con
 `set_plugin` (o desactivar y reactivar en **Plugins**). Si el módulo de cliente
 no llega a la página, recarga la ventana de DSH.
 
+### Opción D — línea de comandos (CLI)
+
+Con el CLI de DSH:
+
+```sh
+dsh plugin --profile web add github:DevJuanP/dsh-altgr-voice
+```
+
+En la app de escritorio el perfil suele llamarse `desktop`; la vía universal es
+**Plugins → Add plugin / Añadir plugin** con la URL del repositorio. Cuando el
+paquete esté publicado en npm, también funcionará `dsh plugin --profile web add
+dsh-altgr-voice`.
+
 ### Tu clave de Groq
 
 1. Entra en <https://console.groq.com/keys> y crea una API key.
@@ -250,10 +263,16 @@ evitar— está en [IMPLEMENTACION.md](IMPLEMENTACION.md).
 - Índice de este plugin (para Discover): <https://devjuanp.github.io/dsh-altgr-voice/index.json>
 - El índice sigue el formato 1 de DSH: incluye la versión, el commit exacto de
   Git desde el que se instala y el rango `engines.dsh`.
+- Listado en [DSH Plugin](https://dsh-plugin.org/) (descubrimiento por topic +
+  declaración de listado).
 
 Este plugin es de comunidad y no está afiliado a DeepSeek. DSH valida el
 formato del índice y la compatibilidad del paquete, pero no audita el código de
 los plugins de terceros; instala solo fuentes en las que confíes.
+
+### Declaración de listado en DSH Plugin
+
+This project authorizes [DSH Plugin](https://dsh-plugin.org/) to list this repository and display its plugin information.
 
 ---
 
