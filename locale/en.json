@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "AltGr voice input",
+    "description": "Hold AltGr in DeepSeek Harness to dictate into the composer with Groq Whisper. The microphone icon in the composer lights up while recording and while transcribing. Audio is sent to Groq; the API key stays in the Host credentials (GROQ_API_KEY). Open Plugins → AltGr voice input → Configure to save your key, language, model and prompt. Works while the DSH window has focus; click the mic icon to start or stop without the keyboard. The first use asks for microphone permission. The default recognition language is Spanish (configurable). Turning the plugin off removes both the shortcut and the icon."
+  }
+}

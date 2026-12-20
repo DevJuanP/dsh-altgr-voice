@@ -1,0 +1,8 @@
+- insert:
+    - id: dsh-altgr-voice
+      name: 'dsh-altgr-voice'
+      config:
+        language: es
+        model: whisper-large-v3-turbo
+        prompt: 'DeepSeek Harness, Groq, Warp, Cibertec, DAM II.'
+        apiKeyEnv: GROQ_API_KEY

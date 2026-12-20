@@ -1,0 +1,63 @@
+{
+  "name": "dsh-altgr-voice",
+  "version": "1.1.0",
+  "description": "Dictado con AltGr en DeepSeek Harness: mantén pulsado, habla y el texto se inserta en el compositor usando Groq Whisper.",
+  "type": "module",
+  "license": "MIT",
+  "author": "DevJuanP",
+  "homepage": "https://github.com/DevJuanP/dsh-altgr-voice#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DevJuanP/dsh-altgr-voice.git"
+  },
+  "bugs": {
+    "url": "https://github.com/DevJuanP/dsh-altgr-voice/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dictation",
+    "speech-to-text",
+    "voice",
+    "altgr",
+    "groq",
+    "whisper"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4",
+    "node": ">=20.12.0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "routes.js",
+    "settings.js",
+    "groq.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "LICENSE",
+    "README.md",
+    "IMPLEMENTACION.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}

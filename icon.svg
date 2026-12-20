@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="dav-icon-grad" x1="8" y1="4" x2="29" y2="32" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7D9CFF"/>
+      <stop offset="1" stop-color="#5CE3C5"/>
+    </linearGradient>
+  </defs>
+  <rect x="13" y="4.5" width="10" height="17" rx="5" fill="url(#dav-icon-grad)"/>
+  <path d="M8.8 17.2a9.2 9.2 0 0 0 18.4 0" stroke="url(#dav-icon-grad)" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M18 26.4v5.1" stroke="#7D9CFF" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M13.2 31.5h9.6" stroke="#5CE3C5" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

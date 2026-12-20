@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Dictado con AltGr",
+    "description": "Mantén pulsado AltGr en DeepSeek Harness para dictar en el compositor con Groq Whisper. El icono de micrófono del compositor se ilumina al grabar y al transcribir. El audio se envía a Groq; la API key se queda en las credenciales del Host (GROQ_API_KEY). Abre Plugins → Dictado con AltGr → Configurar para guardar tu clave, idioma, modelo y prompt. Funciona mientras la ventana de DSH tiene foco; también puedes pulsar el icono para empezar o parar sin teclado. La primera vez pide permiso de micrófono. El idioma de reconocimiento por defecto es español (configurable). Al desactivar el plugin desaparecen el atajo y el icono."
+  }
+}
