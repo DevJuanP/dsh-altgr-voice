@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "title": {
+    "es": "Plugins de DevJuanP",
+    "en": "DevJuanP DSH plugins"
+  },
+  "description": {
+    "es": "Plugins de comunidad para DeepSeek Harness. Dictado con AltGr usando Groq Whisper.",
+    "en": "Community plugins for DeepSeek Harness. AltGr dictation using Groq Whisper."
+  },
+  "metadata": {
+    "categories": {
+      "voice": {
+        "title": {
+          "es": "Voz y dictado",
+          "en": "Voice & dictation"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-altgr-voice",
+      "title": {
+        "es": "Dictado con AltGr",
+        "en": "AltGr voice input"
+      },
+      "description": {
+        "es": "Mantén pulsado AltGr en el compositor de DeepSeek Harness, habla y suelta para insertar la transcripción de Groq Whisper en tu borrador. Añade un micrófono que se pinta al grabar y una página de configuración en Plugins para guardar tu clave de Groq, idioma, modelo y prompt.",
+        "en": "Hold AltGr in the DeepSeek Harness composer, speak and release to insert the Groq Whisper transcript into your draft. Adds a microphone icon that lights up while recording and a settings page in Plugins to save your Groq key, language, model and prompt."
+      },
+      "icon": "icon.svg",
+      "author": "DevJuanP",
+      "homepage": "https://devjuanp.github.io/dsh-altgr-voice/",
+      "repository": {
+        "url": "https://github.com/DevJuanP/dsh-altgr-voice"
+      },
+      "metadata": {
+        "category": "voice",
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "altgr",
+          "dictation",
+          "voice",
+          "speech-to-text",
+          "groq",
+          "whisper"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.1.0",
+          "publishTimestamp": 1797735305,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/DevJuanP/dsh-altgr-voice",
+            "commit": "af4b07664cb8b08a283e0d79f82d743dd53b78d9"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.4"
+          }
+        }
+      ]
+    }
+  ]
+}
